@@ -6,6 +6,7 @@ const root = new URL("..", import.meta.url);
 const pkg = JSON.parse(await readFile(new URL("package.json", root), "utf8"));
 const outfile = fileURLToPath(new URL("dist/ultrawide-crop.user.js", root));
 
+const USCRIPT_URL = "https://raw.githubusercontent.com/IronWolf65/ultrawide-crop/main/dist/ultrawide-crop.user.js";
 const banner = `// ==UserScript==
 // @name         Ultrawide Crop
 // @namespace    https://local.ultrawide-crop/
@@ -15,6 +16,8 @@ const banner = `// ==UserScript==
 // @run-at       document-start
 // @grant        GM_getValue
 // @grant        GM_setValue
+// @updateURL    ${USCRIPT_URL}
+// @downloadURL  ${USCRIPT_URL}
 // ==/UserScript==
 `;
 
