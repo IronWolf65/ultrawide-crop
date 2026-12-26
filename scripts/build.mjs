@@ -11,6 +11,7 @@ const banner = `// ==UserScript==
 // @name         Ultrawide Crop
 // @namespace    https://local.ultrawide-crop/
 // @version      ${pkg.version}
+// @author       IronWolf65
 // @description  Crops baked-in horizontal black bars from fullscreen video without cropping the picture.
 // @match        *://*/*
 // @run-at       document-start

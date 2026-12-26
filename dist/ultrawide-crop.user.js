@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         Ultrawide Crop
 // @namespace    https://local.ultrawide-crop/
-// @version      0.1.0
+// @version      0.1.1
+// @author       IronWolf65
 // @description  Crops baked-in horizontal black bars from fullscreen video without cropping the picture.
 // @match        *://*/*
 // @run-at       document-start
