@@ -1,13 +1,19 @@
 # Ultrawide Crop
 
-[![Установить в Tampermonkey](https://img.shields.io/badge/Установить-Tampermonkey-00485B)](https://raw.githubusercontent.com/IronWolf65/ultrawide-crop/main/dist/ultrawide-crop.user.js)
+[![Установить в Tampermonkey](https://img.shields.io/badge/Установить-Tampermonkey-00485B)](https://github.com/IronWolf65/ultrawide-crop/releases/latest/download/ultrawide-crop.user.js)
 
 Userscript для Tampermonkey: в полноэкранном режиме убирает зашитые горизонтальные чёрные полосы у `<video>` и вписывает активный кадр в экран без искажения пропорций и обрезки содержимого. Например, контент 21:9 внутри кадра 16:9 на ultrawide-экране. Если картинка дополнительно окружена чёрными полями слева и справа, они тоже учитываются и обрезаются, чтобы активный кадр занимал максимальную высоту экрана.
 
 ## Установка
 
+> [!WARNING]
+> **Для пользователей Tampermonkey 5.2+ (MV3) в Chromium-браузерах** (Chrome, Edge, Brave, Vivaldi и др.) нужно:
+>
+> 1. Открыть `chrome://extensions` и включить **«Режим разработчика»**.
+> 2. В Chromium 138+ открыть «Сведения» Tampermonkey и включить **«Разрешить пользовательские скрипты»**.
+
 1. Установите расширение [Tampermonkey](https://www.tampermonkey.net/) для своего браузера.
-2. Нажмите кнопку **«Установить в Tampermonkey»** выше или откройте `dist/ultrawide-crop.user.js` в браузере — Tampermonkey предложит установить скрипт.
+2. Нажмите кнопку **«Установить в Tampermonkey»** выше — откроется файл `ultrawide-crop.user.js`, Tampermonkey предложит установить скрипт. Либо скачайте файл из [Releases](https://github.com/IronWolf65/ultrawide-crop/releases) и откройте его в браузере.
 3. Откройте видео в полноэкранном режиме: если у кадра есть чёрные полосы, скрипт подстроит изображение автоматически.
 
 Скрипт работает на любом сайте с `<video>` (YouTube, встроенные плееры и т. д.). Обновления Tampermonkey проверяет автоматически по `@updateURL` из шапки скрипта; вручную — повторным нажатием кнопки установки.

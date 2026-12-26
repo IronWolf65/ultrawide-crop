@@ -7,8 +7,8 @@
 // @run-at       document-start
 // @grant        GM_getValue
 // @grant        GM_setValue
-// @updateURL    https://raw.githubusercontent.com/IronWolf65/ultrawide-crop/main/dist/ultrawide-crop.user.js
-// @downloadURL  https://raw.githubusercontent.com/IronWolf65/ultrawide-crop/main/dist/ultrawide-crop.user.js
+// @updateURL    https://github.com/IronWolf65/ultrawide-crop/releases/latest/download/ultrawide-crop.user.js
+// @downloadURL  https://github.com/IronWolf65/ultrawide-crop/releases/latest/download/ultrawide-crop.user.js
 // ==/UserScript==
 
 "use strict";
